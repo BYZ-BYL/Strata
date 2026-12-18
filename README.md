@@ -1,3 +1,7 @@
+<div align="center">
+  <strong>⚠️ Unofficial fork / shortcut — not the original author. All credit to the original project.</strong><br>
+  <strong>⚠️ 非官方 Fork / 快捷方式，本人非原作者，一切成果归原作者所有。</strong>
+</div>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="app/host/public/brand/strata-lockup-dark.svg">
